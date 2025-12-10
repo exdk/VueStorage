@@ -1,0 +1,1 @@
+Storage.getData('info', { cId: window.instVue.$route.params.cId });
